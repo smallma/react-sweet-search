@@ -1,5 +1,5 @@
 import React from 'react';
-import ReactDOM from 'react-dom';
+import { createRoot } from 'react-dom/client';
 
 import SweetSearch from "./components/SweetSearch.js";
 
@@ -26,9 +26,6 @@ const cancelFn = function (endSearch) {
   // sometimes needs to cancel search
 }
 
-ReactDOM.render(
-  <div style={styles.main}>
+createRoot(document.getElementById("react")).render(<div style={styles.main}>
     <SweetSearch search={searchFn} cancel={cancelFn} />
-  </div>,
-  document.getElementById("react")
-);
+  </div>);

@@ -1,80 +1,94 @@
 @keyframes jump {
   0% {
-    transform: scale(0.1); }
+    transform: scale(0.1);
+  }
   60% {
-    transform: scale(1.4); }
+    transform: scale(1.4);
+  }
   90% {
-    transform: scale(0.8); }
+    transform: scale(0.8);
+  }
   100% {
-    transform: scale(1); } }
-
+    transform: scale(1);
+  }
+}
 .sweet__search .btn__search svg {
-  color: #ffffff; }
-
+  color: #ffffff;
+}
 .sweet__search input, .sweet__search .btn__search, .sweet__search .btn__search svg {
   display: inline-block;
-  vertical-align: middle; }
-
+  vertical-align: middle;
+}
 .sweet__search input {
-  transition: all 220ms ease-out; }
-
+  transition: all 220ms ease-out;
+}
 .sweet__search .btn__search * {
-  transition: all 80ms ease; }
-
+  transition: all 80ms ease;
+}
 .sweet__search input {
   height: 60px;
   width: 0;
   padding: 0;
   border: 0;
-  font-size: 18px; }
-  .sweet__search input:focus {
-    outline: none; }
-  .sweet__search input.active {
-    padding-left: 18px;
-    width: 245px; }
-  .sweet__search input.ready {
-    box-shadow: 0 3px 5px #b5b4b4; }
-
+  font-size: 18px;
+}
+.sweet__search input:focus {
+  outline: none;
+}
+.sweet__search input.active {
+  padding-left: 18px;
+  width: 245px;
+}
+.sweet__search input.ready {
+  box-shadow: 0 3px 5px #b5b4b4;
+}
 .sweet__search .btn__search {
   position: relative;
   width: 60px;
   height: 60px;
   color: #ffffff;
   font-size: 28px;
-  background-color: #00c6ff; }
-  .sweet__search .btn__search.click svg {
-    animation-name: jump;
-    animation-duration: 500ms;
-    animation-iteration-count: 1; }
-  .sweet__search .btn__search.ready {
-    box-shadow: 0 3px 5px #b5b4b4; }
-    .sweet__search .btn__search.ready:before {
-      content: '';
-      position: absolute;
-      left: -30px;
-      border-color: transparent #f3f3f3 #f3f3f3 transparent;
-      border-style: solid solid solid solid;
-      border-width: 30px 15px;
-      height: 0px;
-      width: 0px; }
-  .sweet__search .btn__search.search {
-    background-color: #00a6fe;
-    font-size: 18px; }
-    .sweet__search .btn__search.search svg {
-      top: 20px;
-      margin-left: -9px; }
-
+  background-color: #00c6ff;
+}
+.sweet__search .btn__search.click svg {
+  animation-name: jump;
+  animation-duration: 500ms;
+  animation-iteration-count: 1;
+}
+.sweet__search .btn__search.ready {
+  box-shadow: 0 3px 5px #b5b4b4;
+}
+.sweet__search .btn__search.ready:before {
+  content: "";
+  position: absolute;
+  left: -30px;
+  border-color: transparent #f3f3f3 #f3f3f3 transparent;
+  border-style: solid solid solid solid;
+  border-width: 30px 15px;
+  height: 0px;
+  width: 0px;
+}
+.sweet__search .btn__search.search {
+  background-color: #00a6fe;
+  font-size: 18px;
+}
+.sweet__search .btn__search.search svg {
+  top: 20px;
+  margin-left: -9px;
+}
 .sweet__search .icon__search {
   top: 15px;
   left: 50%;
-  margin-left: -14px; }
-
+  margin-left: -14px;
+}
 .sweet__search .icon__loading {
   top: 12px;
-  left: 13px; }
-
+  left: 13px;
+}
 .sweet__search .icon__search, .sweet__search .icon__loading {
   position: absolute;
-  opacity: 1; }
-  .sweet__search .icon__search.disable, .sweet__search .icon__loading.disable {
-    opacity: 0 !important; }
+  opacity: 1;
+}
+.sweet__search .icon__search.disable, .sweet__search .icon__loading.disable {
+  opacity: 0 !important;
+}

@@ -1,14 +1,14 @@
 import React from 'react';
 import classNames from 'classnames';
 
-import ReactDOM from 'react-dom';
-import FaSearch from 'react-icons/lib/fa/search';
+import createReactClass from 'create-react-class';
+import { FaSearch } from 'react-icons/fa';
 import Loading from 'react-loading';
 
 // require('../sass/SweetSearch.sass');
 
 
-export default React.createClass({
+export default createReactClass({
   getInitialState() {
     return {
       isInputActive: false,
@@ -54,7 +54,7 @@ export default React.createClass({
   // End Search
   _endSearch: function () {
     const that = this;
-    const inputDom = ReactDOM.findDOMNode(this.refs.theInput);
+    const inputDom = this.searchInput;
 
     this.setState({
       isInputActive: false,
@@ -80,7 +80,7 @@ export default React.createClass({
 
   _handleSearch: function () {
     const that = this;
-    const inputDom = ReactDOM.findDOMNode(this.refs.theInput);
+    const inputDom = this.searchInput;
     const inputValue = inputDom.value;
 
     this.setState({
@@ -112,7 +112,7 @@ export default React.createClass({
 
     // Show Search Animation
     this._showSearch.apply(this);
-    ReactDOM.findDOMNode(this.refs.theInput).focus();
+    this.searchInput.focus();
   },
 
   _handleClick: function() {
@@ -134,7 +134,7 @@ export default React.createClass({
 
     return (
       <div className="sweet__search">
-        <input ref="theInput" className={inputClass} type="text" name="search" onKeyPress = {this._handleKeyPress}></input>
+        <input ref={(element) => { this.searchInput = element; }} className={inputClass} type="text" name="search" onKeyPress = {this._handleKeyPress}></input>
         <div className={btnClass} onClick={this._handleClick}>
           <FaSearch className={iconSearchClass} color='#e3e3e3'/>
           <div className={iconLoadingClass}>
